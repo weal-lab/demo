@@ -3,16 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Lunic株式会社 ロゴ案（3方向）</title>
+<title>Lunic株式会社 ロゴ案（5方向）</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Inter:wght@500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
 <style>
   *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
-  body{font-family:'Noto Sans JP','Inter',sans-serif;background:#f5f6f8;color:#14171a;padding:60px 24px;line-height:1.7;}
+  body{font-family:'Noto Sans JP','Manrope',sans-serif;background:#f5f6f8;color:#14171a;padding:60px 24px;line-height:1.7;}
   h1{font-size:24px;font-weight:800;text-align:center;margin-bottom:8px;}
-  .lead{text-align:center;color:#4b5259;font-size:14px;max-width:620px;margin:0 auto 48px;}
-  .grid{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
+  .lead{text-align:center;color:#4b5259;font-size:14px;max-width:640px;margin:0 auto 48px;}
+  .grid{max-width:1160px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;}
   .card{background:#fff;border:1px solid #e7e9ec;border-radius:18px;padding:28px;}
   .card h2{font-size:16px;font-weight:700;margin-bottom:4px;}
   .card .tag{display:inline-block;font-size:11px;font-weight:700;color:#0e9e4d;background:#e6faef;padding:3px 10px;border-radius:20px;margin-bottom:16px;}
@@ -22,7 +22,11 @@
   .swatch svg{width:72px;height:72px;}
   .lockup{display:flex;align-items:center;gap:10px;justify-content:center;margin-bottom:16px;}
   .lockup svg{width:32px;height:32px;}
-  .lockup span{font-family:'Inter',sans-serif;font-weight:800;font-size:20px;letter-spacing:-0.01em;}
+  .lockup span{font-family:'Manrope',sans-serif;font-weight:800;font-size:20px;letter-spacing:-0.01em;}
+  .wordmark-only{display:flex;align-items:flex-start;gap:4px;justify-content:center;}
+  .wordmark-only .word{font-family:'Manrope',sans-serif;font-weight:800;font-size:40px;letter-spacing:-0.02em;color:#14171a;}
+  .wordmark-only .diamond{width:9px;height:9px;background:#17c964;transform:rotate(45deg);margin-top:6px;}
+  .swatch.dark .wordmark-only .word{color:#fff;}
   .desc{font-size:12.5px;color:#4b5259;margin-bottom:14px;}
   .fav-row{display:flex;gap:10px;align-items:center;}
   .fav{width:22px;height:22px;border-radius:6px;background:#fff;border:1px solid #e7e9ec;display:flex;align-items:center;justify-content:center;}
@@ -39,8 +43,8 @@
 </head>
 <body>
 
-<h1>Lunic株式会社 ロゴ案（3方向）</h1>
-<p class="lead">NGモチーフ（電球・握手・人物シルエット・地球・羽・棒グラフ・成長系テンプレート）を避け、"Luminous × Unique"というブランド由来をそれぞれ異なる切り口で抽象化しています。</p>
+<h1>Lunic株式会社 ロゴ案（5方向）</h1>
+<p class="lead">NGモチーフ（電球・握手・人物シルエット・地球・羽・棒グラフ・成長系テンプレート）に加え、AI生成ロゴにありがちなグラデーション・ドロップシャドウ・使い古された抽象シンボルも避け、フラットな幾何学と線画のみで"Luminous × Unique"を5つの異なる切り口で抽象化しています。</p>
 
 <div class="grid">
 
@@ -155,11 +159,61 @@
     </div>
   </div>
 
+  <div class="card">
+    <span class="tag">CONCEPT D</span>
+    <h2>Wordmark（ワードマーク）</h2>
+    <div class="swatch light">
+      <div class="wordmark-only"><span class="word">Lunic</span><span class="diamond"></span></div>
+    </div>
+    <div class="swatch dark">
+      <div class="wordmark-only"><span class="word">Lunic</span><span class="diamond"></span></div>
+    </div>
+    <div class="lockup">
+      <div class="wordmark-only" style="transform:scale(0.55);"><span class="word">Lunic</span><span class="diamond"></span></div>
+    </div>
+    <p class="desc">アイコンを持たず、タイポグラフィのみで構成。Stripeの世界観に最も近いミニマル・アプローチ。語尾に置いた小さなグリーンのダイヤ（ファセットの欠片）だけを固有のディテールとし、名刺・契約書等のテキスト表記でも崩れない実用性を重視。</p>
+    <div class="fav-row">
+      <div class="fav"><span style="font-family:'Manrope',sans-serif;font-weight:800;font-size:13px;">L</span></div>
+      <div class="fav dark"><span style="font-family:'Manrope',sans-serif;font-weight:800;font-size:13px;color:#fff;">L</span></div>
+      <span class="fav-label">favicon想定（頭文字のみ）</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <span class="tag">CONCEPT E</span>
+    <h2>Eclipse（重なる輪）マーク</h2>
+    <div class="swatch light">
+      <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="38" cy="50" r="28" fill="none" stroke="#14171a" stroke-width="7"/>
+        <circle cx="62" cy="50" r="28" fill="none" stroke="#17c964" stroke-width="7"/>
+      </svg>
+    </div>
+    <div class="swatch dark">
+      <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="38" cy="50" r="28" fill="none" stroke="#ffffff" stroke-width="7"/>
+        <circle cx="62" cy="50" r="28" fill="none" stroke="#17c964" stroke-width="7"/>
+      </svg>
+    </div>
+    <div class="lockup">
+      <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="38" cy="50" r="28" fill="none" stroke="#14171a" stroke-width="7"/>
+        <circle cx="62" cy="50" r="28" fill="none" stroke="#17c964" stroke-width="7"/>
+      </svg>
+      <span>Lunic</span>
+    </div>
+    <p class="desc">2つの輪が重なる様子で「企業とLunicの伴走」「光が重なり合う瞬間」を表現。塗りつぶさない線画のみの構成で、地球（単一の塗り球体）とは明確に区別。もっとも軽やかで、名刺やSNSアイコンなど小面積での視認性も良好。</p>
+    <div class="fav-row">
+      <div class="fav"><svg viewBox="0 0 100 100"><circle cx="38" cy="50" r="28" fill="none" stroke="#14171a" stroke-width="10"/><circle cx="62" cy="50" r="28" fill="none" stroke="#17c964" stroke-width="10"/></svg></div>
+      <div class="fav dark"><svg viewBox="0 0 100 100"><circle cx="38" cy="50" r="28" fill="none" stroke="#ffffff" stroke-width="10"/><circle cx="62" cy="50" r="28" fill="none" stroke="#17c964" stroke-width="10"/></svg></div>
+      <span class="fav-label">favicon想定 22px</span>
+    </div>
+  </div>
+
 </div>
 
 <div class="note">
   <p><b>推奨：Concept A（Facetマーク）</b>を軸に提案します。理由：①NGモチーフ（電球等）を避けつつ"Luminous"を光の屈折として表現できる、②濃淡4面のグラデーションが「高級感」「洗練さ」を演出しやすい、③コーポレートサイトのヘッダー・favicon・名刺等、あらゆるサイズで視認性を保てる。</p>
-  <p style="margin-top:8px;">Concept B（Aperture）はモーション演出、Concept C（Beam）は最もミニマルで応用しやすい方向性として、提案時の"選べる複数案"として併存させています。実際の提案時はクライアントの反応を見て1〜2案に絞り込みます。</p>
+  <p style="margin-top:8px;">Concept B（Aperture）はモーション演出、Concept C（Beam）は最もミニマルで応用しやすい方向性、Concept D（Wordmark）はStripeの参考イメージに最も忠実なタイポグラフィ重視案、Concept E（Eclipse）は最も軽量で小面積表示に強い案として、提案時の"選べる複数案"として併存させています。実際の提案時はクライアントの反応を見て1〜2案に絞り込みます。</p>
   <p style="margin-top:8px;">※これらはCrowdWorks応募前のブラッシュアップ用ラフ案です。受注後はヒアリングを踏まえて最終調整（線の太さ・比率・タイポグラフィとの組み合わせ等）を行います。</p>
 </div>
 
