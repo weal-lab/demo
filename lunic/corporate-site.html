@@ -7,6 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpolygon points='50,10 50,45 12,42' fill='%230e9e4d'/%3E%3Cpolygon points='50,10 88,42 50,45' fill='%2317c964'/%3E%3Cpolygon points='12,42 50,45 50,90' fill='%238fe8b8'/%3E%3Cpolygon points='50,45 50,90 88,42' fill='%233dd67d'/%3E%3C/svg%3E">
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
   html { scroll-behavior: smooth; }
@@ -65,19 +66,7 @@
     gap: 20px;
   }
   .header-logo { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
-  .logo-mark {
-    width: 30px; height: 30px;
-    background: linear-gradient(135deg, var(--green) 0%, #0aa85a 100%);
-    border-radius: 9px;
-    position: relative;
-  }
-  .logo-mark::after {
-    content: '';
-    position: absolute;
-    inset: 8px;
-    background: var(--white);
-    border-radius: 4px;
-  }
+  .logo-mark { width: 28px; height: 28px; flex-shrink: 0; display: block; }
   .logo-text { font-size: 19px; font-weight: 800; letter-spacing: -0.01em; color: var(--ink); font-family: 'Inter', sans-serif; }
 
   .header-nav { display: flex; gap: 34px; align-items: center; }
@@ -495,6 +484,21 @@
   .footer-col a:hover { color: var(--green); }
   .footer-bottom { display: flex; justify-content: space-between; font-size: 12px; flex-wrap: wrap; gap: 10px; }
 
+  /* ===== SCROLL REVEAL ===== */
+  @media (prefers-reduced-motion: no-preference) {
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.7s cubic-bezier(0.16,1,0.3,1), transform 0.7s cubic-bezier(0.16,1,0.3,1);
+    }
+    .reveal.in-view { opacity: 1; transform: translateY(0); }
+    .mvv-grid .reveal:nth-child(2) { transition-delay: 0.1s; }
+    .mvv-grid .reveal:nth-child(3) { transition-delay: 0.2s; }
+    .service-grid .reveal:nth-child(2) { transition-delay: 0.08s; }
+    .service-grid .reveal:nth-child(3) { transition-delay: 0.16s; }
+    .service-grid .reveal:nth-child(4) { transition-delay: 0.24s; }
+  }
+
   /* ===== RESPONSIVE ===== */
   @media (max-width: 860px) {
     .header-nav { display: none; }
@@ -521,7 +525,12 @@
 
 <header>
   <div class="header-logo">
-    <div class="logo-mark"></div>
+    <svg class="logo-mark" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <polygon points="50,10 50,45 12,42" fill="#0e9e4d"/>
+      <polygon points="50,10 88,42 50,45" fill="#17c964"/>
+      <polygon points="12,42 50,45 50,90" fill="#8fe8b8"/>
+      <polygon points="50,45 50,90 88,42" fill="#3dd67d"/>
+    </svg>
     <div class="logo-text">Lunic</div>
   </div>
   <nav class="header-nav">
@@ -574,8 +583,8 @@
 
 <section class="about" id="about">
   <div class="section-inner about-grid">
-    <div class="about-visual"></div>
-    <div class="about-copy">
+    <div class="about-visual reveal"></div>
+    <div class="about-copy reveal">
       <div class="section-tag">ABOUT US</div>
       <h3>「わかりやすさ」と「勢い」を、<br>マーケティングに。</h3>
       <p>
@@ -601,19 +610,19 @@
       <h2 class="section-title">私たちが大切にしていること</h2>
     </div>
     <div class="mvv-grid">
-      <div class="mvv-card">
+      <div class="mvv-card reveal">
         <div class="mvv-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg></div>
         <div class="mvv-label">Mission</div>
         <h4>企業の"次の一歩"に、<br>熱量を灯す。</h4>
         <p>マーケティングを通じて、企業が本来持つ強みが正しく届く世界をつくります。</p>
       </div>
-      <div class="mvv-card">
+      <div class="mvv-card reveal">
         <div class="mvv-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="0.5"/></svg></div>
         <div class="mvv-label">Vision</div>
         <h4>「マーケティングと言えばLunic」<br>と言われる存在に。</h4>
         <p>BtoB領域における意思決定パートナーとして、業界内での第一想起を目指します。</p>
       </div>
-      <div class="mvv-card">
+      <div class="mvv-card reveal">
         <div class="mvv-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.35-9.5-8.5C.6 8.7 2.2 5 6 5c2 0 3.5 1.2 4 2.5C10.5 6.2 12 5 14 5c3.8 0 5.4 3.7 3.5 7.5C15 16.65 12 21 12 21z"/></svg></div>
         <div class="mvv-label">Value</div>
         <h4>データで語り、<br>誠実に伴走する。</h4>
@@ -631,7 +640,7 @@
       <p class="section-desc">戦略立案から実行・改善まで、フェーズに合わせて必要な支援を組み合わせます。</p>
     </div>
     <div class="service-grid">
-      <div class="service-card">
+      <div class="service-card reveal">
         <div class="service-num">01</div>
         <div class="service-body">
           <h4>マーケティング戦略設計</h4>
@@ -639,7 +648,7 @@
           <div class="service-tags"><span>市場調査</span><span>KPI設計</span></div>
         </div>
       </div>
-      <div class="service-card">
+      <div class="service-card reveal">
         <div class="service-num">02</div>
         <div class="service-body">
           <h4>Web広告運用</h4>
@@ -647,7 +656,7 @@
           <div class="service-tags"><span>広告運用</span><span>ABテスト</span></div>
         </div>
       </div>
-      <div class="service-card">
+      <div class="service-card reveal">
         <div class="service-num">03</div>
         <div class="service-body">
           <h4>コンテンツマーケティング</h4>
@@ -655,7 +664,7 @@
           <div class="service-tags"><span>SEO</span><span>ライティング</span></div>
         </div>
       </div>
-      <div class="service-card">
+      <div class="service-card reveal">
         <div class="service-num">04</div>
         <div class="service-body">
           <h4>データ分析・レポーティング</h4>
@@ -668,7 +677,7 @@
 </section>
 
 <section class="culture" id="culture">
-  <div class="section-inner culture-inner">
+  <div class="section-inner culture-inner reveal">
     <div class="section-tag">CULTURE</div>
     <h2 class="section-title">この会社で働く、という選択。</h2>
     <p class="culture-desc">
@@ -689,7 +698,7 @@
       <div class="section-tag">COMPANY</div>
       <h2 class="section-title">会社概要</h2>
     </div>
-    <dl class="company-table">
+    <dl class="company-table reveal">
       <div class="company-row"><dt>会社名</dt><dd>Lunic株式会社</dd></div>
       <div class="company-row"><dt>設立</dt><dd class="placeholder">[設立年月 ダミー]</dd></div>
       <div class="company-row"><dt>代表者</dt><dd class="placeholder">[代表者名 ダミー]</dd></div>
@@ -707,7 +716,7 @@
       <div class="section-tag">FAQ</div>
       <h2 class="section-title">よくあるご質問</h2>
     </div>
-    <div class="faq-list">
+    <div class="faq-list reveal">
       <div class="faq-item">
         <button class="faq-q"><span><span class="q-mark">Q.</span> ご相談から契約までどのくらいかかりますか?</span><span class="plus"></span></button>
         <div class="faq-a"><p>初回ヒアリングから提案書提示まで最短1週間、ご契約後は最短2週間で運用を開始できます。</p></div>
@@ -729,7 +738,7 @@
 </section>
 
 <section id="contact" style="background:var(--gray-100);">
-  <div class="section-inner contact-grid">
+  <div class="section-inner contact-grid reveal">
     <div class="contact-info">
       <div class="section-tag">CONTACT</div>
       <h3>お気軽にご相談ください</h3>
@@ -758,7 +767,12 @@
     <div class="footer-top">
       <div class="footer-brand">
         <div class="footer-logo">
-          <div class="logo-mark"></div>
+          <svg class="logo-mark" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <polygon points="50,10 50,45 12,42" fill="#0e9e4d"/>
+      <polygon points="50,10 88,42 50,45" fill="#17c964"/>
+      <polygon points="12,42 50,45 50,90" fill="#8fe8b8"/>
+      <polygon points="50,45 50,90 88,42" fill="#3dd67d"/>
+    </svg>
           <div class="logo-text">Lunic</div>
         </div>
         <p>数字で語る、熱量あるBtoBマーケティング支援会社。</p>
@@ -806,6 +820,16 @@
       if (!isOpen) item.classList.add('open');
     });
   });
+
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in-view');
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
 </script>
 
 </body>
